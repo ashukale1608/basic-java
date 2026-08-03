@@ -1,0 +1,15 @@
+# Compiled Java files
+*.class
+
+# Videos
+*.mp4
+
+# PDF files
+*.pdf
+
+# IDE files
+.idea/
+.vscode/
+
+# Logs
+*.log
